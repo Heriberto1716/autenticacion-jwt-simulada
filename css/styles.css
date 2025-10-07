@@ -1,0 +1,10 @@
+/* styles.css
+   Estilos mínimos de soporte para la demostración.
+   Se utiliza Tailwind para la mayor parte del estilo visual.
+*/
+
+/* Ajustes de tipografía y espaciado */
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

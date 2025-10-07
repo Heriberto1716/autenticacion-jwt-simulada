@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Administración — Aplicación ejemplo</title>
+
+  <script src="js/auth.js" defer></script>
+  <script src="js/middleware.js" defer></script>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+</head>
+<body class="min-h-screen bg-gray-50">
+
+  <nav class="bg-white shadow-sm">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <div class="flex items-center space-x-4">
+        <h1 class="text-lg font-medium">Área de administración</h1>
+      </div>
+
+      <div class="flex items-center space-x-3">
+        <div id="userInfo" class="text-sm text-gray-700"></div>
+        <button id="logoutBtn" class="px-3 py-1 bg-red-500 text-white rounded hover:bg-red-600">Cerrar sesión</button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-6xl mx-auto p-6">
+    <section class="bg-white rounded shadow p-6">
+      <h2 class="text-xl font-semibold mb-3">Sección reservada</h2>
+      <p class="text-gray-600">Solo los usuarios con rol <strong>Administrador</strong> pueden ver esta página.</p>
+
+      <div id="adminContent" class="mt-4">
+        <!-- Aquí se mostrarán controles administrativos si el rol es correcto -->
+      </div>
+    </section>
+  </main>
+
+</body>
+</html>
